@@ -1,0 +1,21 @@
+//profile-title: base64:8J+UpVBzaXBob24gJiBXQVJQIPCflKU=
+//profile-update-interval: 24
+//subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
+//support-url: https://t.me/hiddify
+//profile-web-page-url: https://hiddify.com
+
+psiphon://auto/
+#psiphon://auto/?region=PH&remote_server_list_url=https://example.com/psiphon.txt&remote_server_list_download_filename=psiphon_list&remote_server_list_signature_public_key=..."
+
+# WARP entries with auto license and optimized fragmentation
+warp://auto@188.114.97.170:894#WARP_Fast -> warp://auto@188.114.97.170:894?ifp=40-80&ifps=40-100&ifpd=4-8&ifpm=m4#WARP_Double
+warp://auto@162.159.192.1:894#WARP_Alt1 -> warp://auto@162.159.192.1:894?ifp=40-80&ifps=40-100&ifpd=4-8&ifpm=m4#WARP_Double_Alt
+warp://auto@188.114.96.1:894#WARP_Alt2 -> warp://auto@188.114.96.1:894?ifp=40-80&ifps=40-100&ifpd=4-8&ifpm=m4#WARP_Double_Alt2
+warp://auto@auto#WARP_Auto -> warp://auto@auto?ifpm=m4#WARP_LocalIP
+
+# Additional fragmentation profiles for difficult networks
+warp://auto?ifp=10-20&ifps=40-100&ifpd=10-20#WARP_10-20_40-100_10-20
+warp://auto?ifp=10-20&ifps=40-100&ifpd=30-50#WARP_10-20_40-100_30-50
+warp://auto?ifp=5-10&ifps=40-100&ifpd=10-20#WARP_5-10_40-100_10-20
+warp://auto?ifp=5-10&ifps=40-100&ifpd=30-50#WARP_5-10_40-100_30-50
+warp://auto?ifp=20-30&ifps=30-80&ifpd=5-15&ifpm=m4#WARP_Medium
